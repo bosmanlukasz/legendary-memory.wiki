@@ -1,0 +1,1 @@
+cos tam  i  tak hasla nie znam 
